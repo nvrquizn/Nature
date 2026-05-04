@@ -122,7 +122,7 @@ button#label_currentChannel {
 /* ============================= */
 
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
-    content: url('https://i.ibb.co/PvydYKS8/avatar2logo-20260504060011.png');
+    content: url('https://i.ibb.co/NgSHZfZ3/leaflogo-20260504143312.png');
     width: 250px !important;
     height: 150px !important;
     object-fit: contain !important;
@@ -721,6 +721,21 @@ h3:hover {
 	box-shadow: 0 0 8px #2cffb533;
 }
 
+/* pagedoll */
+.container.main::after {
+	 content: "";
+    background-image: url('https://i.ibb.co/QjjkcmNx/fungipagedoll-20260504144718.png');
+    background-size: cover;
+    position: fixed;
+	display: block;
+    height:200px;
+    width:200px;
+	right:0px;
+    bottom: 1rem;
+	z-index: 1;
+	pointer-events: none;
+}
+
 .table a:link,
 .table a:visited {
 	color: #7dffcc !important; /* jade glow */
@@ -907,7 +922,7 @@ div.slider.round::before {
 
 /* 🌿 Dynasty */
 div.left img {
-    content: url('https://i.ibb.co/N2XcX0yQ/Screenshot-2026-05-04-at-05-42-32.png') !important;
+    content: url('https://i.ibb.co/FqHfRgGN/Screenshot-2026-05-04-at-14-16-18.png') !important;
     object-fit: cover;
     object-position: top;
     padding: 0;
