@@ -123,8 +123,8 @@ button#label_currentChannel {
 
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
     content: url('https://i.ibb.co/NgSHZfZ3/leaflogo-20260504143312.png');
-    width: 250px !important;
-    height: 150px !important;
+    width: 230px !important;
+    height: 120px !important;
     object-fit: contain !important;
 }
 
@@ -300,20 +300,20 @@ div.cave-grid > img[src$="nestingbanner.png"]:hover {
 
 /* regular caves */
 div.cave-grid > img[src$="cavedefault.jpg"] {
-    content: url("https://i.ibb.co/Y7kVHdDC/Screenshot-2026-05-04-at-05-25-20.png") !important;
+    content: url("https://i.ibb.co/nNwqfVZ7/Screenshot-2026-05-04-at-13-51-31.png") !important;
 }
 
 div.cave-grid > img[src$="cavedefault.jpg"]:hover {
-    content: url("https://i.ibb.co/Y7kVHdDC/Screenshot-2026-05-04-at-05-25-20.png") !important;
+    content: url("https://i.ibb.co/nNwqfVZ7/Screenshot-2026-05-04-at-13-51-31.png") !important;
 	transition: 0.9s !important;
 }
 
 div.cave-grid > img[src$="caveunused.jpg"] {
-    content: url("https://i.ibb.co/Y7kVHdDC/Screenshot-2026-05-04-at-05-25-20.png") !important;
+    content: url("https://i.ibb.co/nNwqfVZ7/Screenshot-2026-05-04-at-13-51-31.png") !important;
 }
 
 div.cave-grid > img[src$="caveunused.jpg"]:hover {
-    content: url("https://i.ibb.co/Y7kVHdDC/Screenshot-2026-05-04-at-05-25-20.png") !important;
+    content: url("https://i.ibb.co/nNwqfVZ7/Screenshot-2026-05-04-at-13-51-31.png") !important;
 	transition: 0.9s !important;
 }
 
