@@ -1,0 +1,1178 @@
+/* ========================================================= */
+/* 🌿 Sak (#327675)'s Den CSS - Nature Theme                */
+/* 🍃 Forest Serenity / Earthy aesthetic                    */
+/* ========================================================= */
+
+/*
+READ ME:
+- This CSS is themed for a calm, nature-inspired forest atmosphere.
+- Colors are soft greens, warm browns, muted earth tones, and gentle natural highlights.
+- Do NOT redistribute without credit. 
+- You may make minor changes as long as you message me first, however you cannot remove my credit or edit this heavily
+- Designed for readability + immersive den styling.
+- Thank you so much for choosing my CSS, I hope you enjoy!
+*/
+
+/* font */
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600&display=swap');
+
+:root {
+  /* Nature Forest Palette */
+  --kolur1: #9fcf8f;     /* soft leaf green */
+  --kolur170: #9fcf8fb0; 
+
+  --kolur2: #6fa36b;     /* moss green */
+  --kolur270: #6fa36bb0;
+
+  --kolur3: #1c2b1d;     /* deep forest shade */
+  --kolur370: #1c2b1dc7;
+
+  --kolur350: #2a3f2bd9; /* forest glass */
+
+  --kolur4: #3e5a3f;     /* earthy green */
+  --kolur470: #3e5a3fc7;
+
+  --kolur5: #dff5c9;     /* sunlight highlight */
+  --kolur6: #243526;     /* shadowed foliage */
+  --kolur7: #b8e6a3;     /* soft glow leaf */
+
+  --kolur760: #6fa36b40;
+  --kolur780: #9fcf8f40;
+
+  --darkgray: #141a14;   /* soil shadow */
+  --lightwhite: #f1f7ecce; /* light parchment tone */
+  --white: #ffffff;
+}
+
+/* ============================= */
+/* 🌿 BACKGROUND (FOREST / NATURE) */
+/* ============================= */
+
+@media screen and (max-width: 800px){
+  body {
+    background: url('https://i.ibb.co/MFrWD9d/Screenshot-2026-05-04-at-13-49-40.png') no-repeat center center fixed;
+    background-size: cover;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    /* 🌿 soft leaf-light text */
+    color: var(--kolur1) !important;
+  }
+}
+
+@media screen and (min-width: 801px){
+  body {
+    background: url('https://i.ibb.co/MFrWD9d/Screenshot-2026-05-04-at-13-49-40.png') center center fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px !important;
+
+    /* 🌿 readable warm nature tone */
+    color: var(--kolur1) !important;
+  } 
+}
+
+/* Flower Cursor */
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/flower-67-bfd6722c-32.webp') 32 32, auto !important;
+}
+
+/* ============================= */
+/* 🌿 CHAT (NATURE FOREST) */
+/* ============================= */
+
+#chatMessageList .s-chat-message:nth-child(even) {
+    background: rgba(22, 38, 24, 0.95) !important; /* deep forest */
+    color: #e6f5e8 !important; /* soft leaf light */
+}
+
+#chatMessageList .s-chat-message:nth-child(odd) {
+    background: rgba(34, 58, 36, 0.85) !important; /* moss green */
+    color: #e6f5e8 !important;
+}
+
+.s-chat-message__pinned {
+    background: linear-gradient(
+        90deg,
+        rgba(22,38,24,0.95),
+        rgba(120,170,110,0.18) /* soft sunlight green */
+    ) !important;
+
+    color: #eaf7ec !important;
+    box-shadow: 0 0 12px rgba(140, 200, 120, 0.25); /* subtle glow */
+}
+
+.s-chat-message_timestamp {
+    color: #a6d98f !important; /* fresh leaf green */
+}
+
+div#chatMessageContainer {
+    border: none !important;
+}
+
+button#label_currentChannel {
+    background: linear-gradient(90deg, #162618, #6ea96e) !important; /* forest → light green */
+    color: #f1faee !important;
+}
+
+/* ============================= */
+/* 💦 LOGO REPLACER */
+/* ============================= */
+
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+    content: url('https://i.ibb.co/PvydYKS8/avatar2logo-20260504060011.png');
+    width: 250px !important;
+    height: 150px !important;
+    object-fit: contain !important;
+}
+
+/* ============================= */
+/* 🌊 TOPBAR (WELCOME + LINKS) */
+/* ============================= */
+
+.container.topbar {
+    background: linear-gradient(
+        180deg,
+        rgba(20, 36, 22, 0.95),
+        rgba(14, 28, 18, 0.95)
+    ) !important;
+
+    border-radius: 12px !important;
+
+    box-shadow:
+        inset 0 0 25px rgba(120,170,110,0.10),
+        0 0 12px rgba(140,200,120,0.18),
+        1px 1px 5px var(--darkgray) !important;
+
+    padding: 10px 15px !important;
+    backdrop-filter: blur(6px);
+}
+
+/* 🌊 "Welcome back" text */
+.welcomeback {
+    color: #b7e4a5 !important;
+    font-size: 16px;
+    text-shadow: 0 0 6px rgba(140,200,120,0.4);
+}
+
+/* username link */
+.welcomeback a {
+    color: #8fd47a !important;
+    font-weight: bold;
+    text-shadow: 0 0 8px rgba(120,190,100,0.6);
+    transition: 0.5s;
+}
+
+.welcomeback a:hover {
+    color: #d9f7c8 !important;
+    text-shadow: 0 0 12px rgba(170,230,150,0.8);
+}
+
+/* ============================= */
+/* 🌿 TOP LINKS */
+/* ============================= */
+
+.toplinks {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* links */
+.toplinks li a {
+    color: #b7d7a8 !important; /* soft leaf green */
+    font-size: 15px;
+    text-decoration: none;
+
+    padding: 4px 10px;
+    border-radius: 8px;
+
+    transition: 0.4s ease;
+}
+
+/* hover glow */
+.toplinks li a:hover {
+    color: #e6ffd5 !important; /* light moss highlight */
+
+    background: rgba(144, 187, 120, 0.10); /* subtle moss glow */
+    box-shadow: 0 0 10px rgba(144, 187, 120, 0.25);
+
+    text-shadow: 0 0 6px rgba(200, 255, 180, 0.5);
+}
+
+/* ============================= */
+/* 🍃 ICONS (nature glow) */
+/* ============================= */
+
+.toplinks img.icon {
+    filter:
+        drop-shadow(0 0 4px rgba(144, 187, 120, 0.35))
+        brightness(1.05);
+
+    transition: 0.4s ease;
+}
+
+.toplinks li a:hover img.icon {
+    filter:
+        drop-shadow(0 0 8px rgba(200, 255, 180, 0.6))
+        brightness(1.15);
+}
+
+/* ============================= */
+/* 🌿 CURRENCY NUMBERS */
+/* ============================= */
+
+#silverBeetlesAmt,
+#goldBeetlesAmt {
+    color: #cde7b0 !important; /* pale leaf glow */
+    text-shadow: 0 0 6px rgba(144, 187, 120, 0.5);
+}
+
+/* ============================= */
+/* 🌊 LOGOUT (slightly distinct) */
+/* ============================= */
+
+.toplinks li a[href*="logout"] {
+    color: #cfe8b4 !important; /* soft pale leaf */
+}
+
+.toplinks li a[href*="logout"]:hover {
+    background: rgba(144, 187, 120, 0.12); /* moss glow */
+    box-shadow: 0 0 12px rgba(144, 187, 120, 0.3);
+}
+
+/* ============================= */
+/* 🌿 CAVE IMAGE THEMING */
+/* ============================= */
+
+/* base cave image styling (DO NOT override specific banners) */
+div.cave-grid > img {
+	content: url('https://i.ibb.co/nNwqfVZ7/Screenshot-2026-05-04-at-13-51-31.png') !important;
+    height: 150px;
+    width: 250px;
+    opacity: 0.75;
+    border-radius: 10px !important;
+    box-shadow: 0 0 12px rgba(124, 176, 102, 0.25) !important; /* soft moss glow */
+    transition: 0.3s ease;
+}
+
+/* hover base */
+div.cave-grid > img:hover {
+    content: url('https://i.ibb.co/nNwqfVZ7/Screenshot-2026-05-04-at-13-51-31.png') !important;
+    opacity: 1;
+    filter: brightness(1.08) contrast(1.05);
+}
+
+/* prideoverview */
+div.cave-grid > img[src$="prideoverviewbanner.png"] {
+    content: url('https://i.ibb.co/4cmYF0w/Screenshot-2026-05-04-at-13-52-33.png') !important;
+}
+
+/* hover version */
+div.cave-grid > img[src$="prideoverview.png"]:hover {
+    content: url('https://i.ibb.co/Y7kVHdDC/Screenshot-2026-05-04-at-05-25-20.png') !important;
+	transition: 0.9s !important;
+}
+
+/* unsorted lions */
+div.cave-grid > img[src$="unsortedlionsbanner.png"] {
+    content: url('https://i.ibb.co/pryH4tWw/Screenshot-2026-05-04-at-13-54-32.png') !important;
+}
+
+/* unsorted lions hover */
+div.cave-grid > img[src$="unsortedlionsbanner.png"]:hover {
+    content: url('https://i.ibb.co/pryH4tWw/Screenshot-2026-05-04-at-13-54-32.png') !important;
+	transition: 0.9s !important;
+}
+
+/* nesting */
+div.cave-grid > img[src$="nestingbanner.png"] {
+    content: url('https://i.ibb.co/DgGXnzCc/Screenshot-2026-05-04-at-13-55-09.png') !important;
+}
+
+/* nesting hover */
+div.cave-grid > img[src$="nestingbanner.png"]:hover {
+    content: url('https://i.ibb.co/DgGXnzCc/Screenshot-2026-05-04-at-13-55-09.png') !important;
+	transition: 0.9s !important;
+}
+
+/* regular caves */
+div.cave-grid > img[src$="cavedefault.jpg"] {
+    content: url("https://i.ibb.co/Y7kVHdDC/Screenshot-2026-05-04-at-05-25-20.png") !important;
+}
+
+div.cave-grid > img[src$="cavedefault.jpg"]:hover {
+    content: url("https://i.ibb.co/Y7kVHdDC/Screenshot-2026-05-04-at-05-25-20.png") !important;
+	transition: 0.9s !important;
+}
+
+div.cave-grid > img[src$="caveunused.jpg"] {
+    content: url("https://i.ibb.co/Y7kVHdDC/Screenshot-2026-05-04-at-05-25-20.png") !important;
+}
+
+div.cave-grid > img[src$="caveunused.jpg"]:hover {
+    content: url("https://i.ibb.co/Y7kVHdDC/Screenshot-2026-05-04-at-05-25-20.png") !important;
+	transition: 0.9s !important;
+}
+
+/* ============================= */
+/* 🐾 FEATURED LIONESS */
+/* ============================= */
+
+.lionImage img:first-child {
+    visibility: hidden;
+}
+
+.lionImage {
+    background: url('https://i.ibb.co/nNwqfVZ7/Screenshot-2026-05-04-at-13-51-31.png') no-repeat !important;
+    background-size: cover;
+    box-shadow: 0 0 18px rgba(124, 176, 102, 0.18); /* forest glow */
+}
+
+/* ============================= */
+/* 🌊 CAVE / PANEL STYLE SHIFT */
+/* ============================= */
+
+.cave-grid,
+.mound-grid {
+    background: rgba(3, 18, 24, 0.72) !important; /* deeper ocean night */
+    box-shadow:
+        inset 0 0 25px rgba(79,214,194,0.06),
+        0 0 10px rgba(0,0,0,0.55) !important;
+    border-radius: 12px !important;
+    text-shadow: 1px 1px 1.5px #020c10;
+    max-height: 175px;
+    max-width: 250px;
+    overflow: hidden;
+}
+
+/* ============================= */
+/* 🌊 MOUNDS */
+/* ============================= */
+
+/* beetle mound */
+.mound-grid img {
+    background: url('https://i.ibb.co/rfLVw6f2/Screenshot-2026-05-04-at-13-56-16.png') no-repeat center !important;
+
+    width: 0 !important;
+    height: 0 !important;
+
+    padding-top: 150px;   /* height */
+    padding-right: 250px; /* width */
+
+    border-radius: 10px !important;
+    opacity: 0.75;
+
+    box-shadow: 1px 1px 5px rgba(0,0,0,0.6)!important;
+}
+
+/* hover */
+.mound-grid img:hover {
+    transition: 0.9s !important;
+    opacity: 1;
+}
+
+/* ============================= */
+/* 🌊 LINKS */
+/* ============================= */
+
+a:link,
+a:visited {
+  color: #6fe7ff !important; /* glowing aqua */
+  transition: 0.5s !important;
+  text-shadow: 0 0 6px rgba(79,214,194,0.18);
+}
+
+a:hover {
+  color: #a6fff2 !important; /* bright ocean glow */
+}
+
+/* ============================= */
+/* 🌿 CLEAN GLOW TOUCH */
+/* ============================= */
+
+h1, h2, h3 {
+    text-shadow: 0 0 10px rgba(120, 255, 190, 0.12);
+}
+
+/* ============================= */
+/* 🌿 LION + USER AVATAR */
+/* ============================= */
+
+div#lion_image {
+	opacity: .85;
+	box-shadow: 0 0 12px rgba(120, 255, 190, 0.22) !important;
+	border-radius: 6% !important;
+	overflow: hidden;
+	margin-top: 19px;
+	margin-left: 6px;
+	transition: .6s ease;
+}
+
+div#lion_image:hover {
+	opacity: 1;
+	box-shadow: 0 0 18px rgba(180, 255, 210, 0.35) !important;
+	transition: .6s ease;
+}
+
+table#player img {
+	opacity: 0.85;
+	box-shadow: 0 0 10px rgba(120, 220, 170, 0.18) !important;
+	border-radius: 8px;
+}
+
+table#player img:hover {
+	opacity: 1;
+	box-shadow: 0 0 16px rgba(160, 255, 200, 0.3) !important;
+	transition: .6s ease;
+}
+
+/* ============================= */
+/* 🌿 NAVBAR */
+/* ============================= */
+
+.navbar {
+	background: #0f1f16; /* deep forest night */
+	border-bottom: 0px ridge !important;
+	border-radius: 10px;
+	box-shadow: inset 0 -40px 60px rgba(60, 140, 90, 0.18),
+	            0 0 8px rgba(120, 255, 190, 0.12) !important;
+}
+
+.navbar-default .navbar-nav > li > a {
+	font-size: 18px !important;
+	color: #7dffcc !important; /* soft bioluminescent green */
+}
+
+.navbar-default .navbar-nav > li > a:hover {
+	background: #14261d;
+	color: #bfffe2 !important;
+	text-shadow: 0 0 6px rgba(140, 255, 200, 0.45);
+	border-radius: 18px;
+	box-shadow: inset 0 0 18px rgba(90, 200, 140, 0.22);
+	transition: 0.7s !important;
+}
+
+/* ============================= */
+/* 🌿 MAIN PANEL */
+/* ============================= */
+
+.container.main {
+	background: rgba(14, 22, 16, 0.92) !important;
+	border-left: 0px ridge;
+	border-right: 0px ridge;
+	border-bottom: 0px ridge;
+	border-radius: 10px;
+	box-shadow: inset 0 0 90px rgba(90, 200, 140, 0.10),
+	            0 0 8px rgba(140, 255, 200, 0.08) !important;
+	text-shadow: 0 0 2px rgba(0, 0, 0, 0.8);
+}
+
+/* ============================= */
+/* 🌿 LEFT PANEL */
+/* ============================= */
+
+.col-md-9 {
+	background: none;
+	border-right: none;
+	color: #d8ffe9 !important;
+}
+
+/* ============================= */
+/* 🌿 BREADCRUMB */
+/* ============================= */
+
+.breadcrumb {
+	background: #14261d !important;
+	border: 0px ridge !important;
+	border-radius: 5px;
+	box-shadow: inset 0 0 18px rgba(120, 255, 190, 0.10),
+	            0 0 6px rgba(90, 200, 140, 0.12) !important;
+}
+
+.breadcrumb .active {
+	color: #7dffcc;
+	font-size: 18px !important;
+}
+
+/* ============================= */
+/* 🌿 BUTTONS */
+/* ============================= */
+
+input.floatright {
+	background: rgba(90, 200, 140, 0.12) !important;
+	border: 0px ridge;
+	border-radius: 10px !important;
+	color: #bfffe2 !important;
+	text-shadow: 0 0 4px rgba(120, 255, 190, 0.2) !important;
+	box-shadow: inset 0 0 18px rgba(90, 200, 140, 0.18),
+	            0 0 6px rgba(120, 255, 190, 0.10) !important;
+}
+
+input.floatright:hover {
+	background: rgba(120, 255, 190, 0.16) !important;
+	box-shadow: inset 0 0 22px rgba(140, 255, 200, 0.28),
+	            0 0 10px rgba(120, 255, 190, 0.18) !important;
+	transition: .7s !important;
+}
+
+button.button {
+	background: #122018;
+	border: 0px ridge;
+	border-radius: 10px !important;
+	color: #7dffcc;
+	font-size: 18px !important;
+	text-shadow: 0 0 4px rgba(120, 255, 190, 0.2);
+	box-shadow: inset 0 0 18px rgba(90, 200, 140, 0.14),
+	            0 0 6px rgba(120, 255, 190, 0.10) !important;
+}
+
+button.button:hover {
+	background: #1a2f24;
+	color: #bfffe2;
+	box-shadow: inset 0 0 24px rgba(140, 255, 200, 0.22),
+	            0 0 12px rgba(120, 255, 190, 0.18) !important;
+	transition: .7s !important;
+}
+
+/* ============================= */
+/* 🌿 COMMENT BOX */
+/* ============================= */
+
+#commentBox {
+	background: rgba(20, 34, 24, 0.55) !important;
+	box-shadow: inset 0 0 18px rgba(120, 255, 190, 0.10),
+	            0 0 6px rgba(90, 200, 140, 0.12) !important;
+	border: none !important;
+}
+
+::placeholder {
+	color: #bfffe2 !important;
+}
+
+div.comment {
+	background: rgba(18, 40, 28, 0.55);
+	box-shadow: inset 0 0 18px rgba(120, 255, 190, 0.10),
+	            0 0 6px rgba(90, 200, 140, 0.12) !important;
+	font-weight: bold;
+	color: #eafff5;
+}
+
+input#comment {
+	background: rgba(90, 200, 140, 0.12) !important;
+	color: #0f1a12 !important;
+	border-radius: 10px !important;
+}
+
+small.text-muted {
+	color: #c8ffe9;
+}
+
+small.text-muted a {
+	color: #7dffcc;
+}
+
+input[type="button"].bad {
+	background: #5fcf9b !important;
+	border-radius: 10px !important;
+	color: #0b1a12 !important;
+}
+
+/* 🔥 GENERAL ALERT (neutral notices) */
+.alert {
+	background: #0f1a14; /* forest base */
+	border: 0px ridge;
+	text-align: center;
+	text-shadow: 1px 1px 1.5px #000;
+	border-radius: 10px !important;
+	float: none;
+	color: #7dffcc !important; /* glowing jade */
+	box-shadow: #2ee6a866 0px -50px 36px -28px inset, 1px 1px 5px #000 !important;
+}
+
+/* ⚠️ WARNING ALERT */
+.alert-warning{
+	background: #14231c; /* moss shadow */
+	border: 0px ridge;
+	text-align: center;
+	text-shadow: 1px 1px 1.5px #000;
+	border-radius: 10px !important;
+	float: none;
+	color: #a6fff2 !important; /* soft glow mint */
+	box-shadow: #3cffc866 0px -50px 36px -28px inset, 1px 1px 5px #000 !important;
+}
+
+/* ❗ DANGER ALERT */
+.alert-danger {
+	background: #0a1610 !important; /* deep forest night */
+	text-align: center;
+	border: 0px ridge;
+	text-shadow: 1px 1px 1.5px #000;
+	border-radius: 10px !important;
+	float: none;
+	color: #d2ffe9 !important; /* pale leaf glow */
+	box-shadow: #00ffb266 0px -50px 36px -28px inset, 1px 1px 5px #000 !important;
+}
+
+/* 🜂 SIDE BOXES / FEATURE PANELS */
+.feature,
+div.left {
+	background: #0f1f16 !important; /* forest hollow */
+	box-shadow: #2effa855 0px -80px 36px -28px inset, 1px 1px 5px #000 !important;
+	text-shadow: 1px 1px 1.5px #000;
+	border-radius: 10px !important;
+	border: none!important;
+	color: #7dffcc !important;
+}
+
+/* 🧱 MAIN PANELS */
+.panel {
+	background: #0b1712 !important;
+	border: 0px ridge !important;
+	border-radius: 10px;
+	color:#d6ffef !important;
+	box-shadow: #2cffb555 0px -50px 36px -28px inset, 1px 1px 5px #000 !important;
+}
+
+/* 🔤 TEXT INSIDE BARS */
+.progress div {
+	color: #eafff5 !important;
+	font-size: 13px !important;
+	text-shadow: 1px 1px 1px #000 !important;
+}
+
+/* 🪨 BAR BACKGROUND */
+.progress {
+	background: linear-gradient(#08130f, #10251b);
+	box-shadow:1px 1px 5px #000 !important;
+	border-radius: 20px;
+}
+
+/* 💧 ENERGY BAR */
+.progress-bar-warning {
+   background: linear-gradient(#5fffc1, #3aa86f)!important;
+}
+
+/* 🌿 HUNGER BAR */
+.progress-bar-danger {
+    background: linear-gradient(#3aa86f, #5fffc1)!important;
+}
+
+/* ✨ XP BAR */
+.progress-bar-success {
+    background: linear-gradient(#a6fff2, #5fcf9b)!important;
+}
+
+/* 📊 GENERAL BAR STYLE */
+.progress-bar {
+    background: linear-gradient(#5fffc1, #7dffcc);
+	border-radius: 20px;
+	box-shadow:1px 1px 5px #000 !important;
+}
+
+/* 🏆 ACHIEVEMENT BAR */
+div:nth-child(2)>div>div>div.progress-bar.progress-bar-success {
+	background: linear-gradient(#5fffc1, #3aa86f)!important;
+}
+
+/* 📈 ACCOUNT STANDING */
+th > div > div.progress-bar.progress-bar-success {
+    background: linear-gradient(#7dffcc, #5fffc1)!important;
+}
+
+/* 🌿 MAIN HEADER */
+h1 {
+	color: #7dffcc;
+	font-size: 72px;
+	font-family: 'IM Fell Double Pica SC', serif;
+	text-align: center;
+	text-shadow: 0 0 12px #5fffc1;
+}
+
+/* 🌿 SUB HEADER */
+h2 {
+	color: #a6fff2;
+	font-size: 56px;
+	text-align: center;
+	text-shadow: 0 0 10px #5fcf9b;
+}
+
+/* 🌿 SMALL HEADER */
+h3 {
+	color: #d2ffe9 !important;
+	font-size: 22px !important;
+}
+
+/* ✨ HOVER EFFECT */
+h3:hover {
+	color: #5fffc1 !important;
+	transition: .7s!important;
+}
+
+/* 🪵 MAIN LION INFO TABLE (container) */
+.table {
+	background: #0b1712; /* deep forest panel base */
+	border: 0px ridge;
+	text-shadow: 1px 1px 1.5px #000;
+	border-radius: 10px !important;
+	border-collapse: separate;
+	box-shadow: 0 0 8px #2cffb533;
+}
+
+.table a:link,
+.table a:visited {
+	color: #7dffcc !important; /* jade glow */
+	transition: 0.5s!important;
+}
+
+.table a:active {
+	color: #a6fff2 !important; /* bright leaf flash */
+	transition: 0.5s!important;
+}
+
+.table a:hover {
+	color: #bfffe2 !important; /* soft luminous mint */
+	transform: scale(1.05);
+	transition: 0.7s!important;
+}
+
+/* 🌿 HEADER ROWS */
+.top,
+.bottom,
+th {
+	background: #12261c !important; /* forest glass */
+	box-shadow: 0 0 12px #2cffb533 inset, 1px 1px 5px #000 !important;
+	color: #a6fff2 !important; /* soft glow mint text */
+	font-size: 18px !important;
+	border-radius: 10px;
+}
+
+.table .left {
+	background: #0f2018 !important; /* shaded moss edge */
+	box-shadow: 0 0 10px #2cffb522 inset !important;
+	border-radius: 10px;
+}
+
+input,
+select,
+textarea {
+	background: #0b1712 !important;
+	border: 0px ridge !important;
+	box-shadow: 0 0 10px #2cffb533 inset, 1px 1px 5px #000 !important;
+	border-radius: 10px;
+	color: #d2ffe9 !important;
+	text-shadow: 1px 1px 2px #000 !important;
+}
+
+.inner-table .left {
+	background: #12261c !important;
+	color: #7dffcc !important;
+	box-shadow: 0 0 10px #2cffb522 inset, 1px 1px 5px #000 !important;
+}
+
+.inner-table .right {
+	background: #0b1712 !important;
+	box-shadow: 0 0 12px #2cffb533 inset, 1px 1px 5px #000 !important;
+	color: #a6fff2 !important;
+	border-radius: 10px;
+}
+
+.right_odd {
+	background: #08140f !important;
+	box-shadow: 0 0 10px #2cffb522 inset !important;
+}
+
+.item-header {
+	background: #12261c !important;
+	border-radius: 10px;
+	box-shadow: 0 0 10px #2cffb533 inset !important;
+	color: #7dffcc !important;
+	font-size: 15px !important;
+}
+
+.item {
+	background: #0b1712 !important;
+	box-shadow: 0 0 12px #2cffb533 inset, 1px 1px 5px #000 !important;
+	border-radius: 10px;
+	border: 0px ridge !important;
+}
+
+.item-footer {
+	background: #08140f;
+}
+
+/* 🌿 SLIDER */
+div.slider.round {
+	background: #5fffc1 !important; /* forest glow core */
+}
+
+div.slider.round::before {
+	background: #a6fff2 !important; /* soft orb */
+}
+
+/* 🧊 BOX CONTAINERS */
+.boxcontainer {
+	background: none;
+	height: auto;
+	padding: 0px;
+	display: flex;
+	justify-content: center;
+}
+
+/* 🌌 BOXES */
+.Box1,
+.Box2 {
+	float: left;
+	background: linear-gradient(180deg, #0b1712, #08140f);
+	color: #d2ffe9;
+	padding: 15px;
+	border: 0px ridge !important;
+	box-shadow: 0 0 20px #2cffb51a inset, 1px 1px 5px #000 !important;
+	border-radius: 10px;
+	margin: 5px;
+	height: 300px;
+	width: 350px;
+	overflow: hidden;
+	margin-bottom: 25px;
+	transition: 1s;
+}
+
+.Box1:hover,
+.Box2:hover {
+	overflow-y: auto;
+}
+
+/* 🌿 SCROLLBAR */
+::-webkit-scrollbar {
+	width: 9px;
+	height: 9px;
+}
+
+::-webkit-scrollbar-track {
+	background: #08140f;
+	box-shadow: 0 0 10px #2cffb522 inset, 1px 1px 5px #000 !important;
+	border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+	background: #5fffc1;
+	box-shadow: 0 0 12px #2cffb533 inset, 1px 1px 5px #000 !important;
+	border-radius: 10px;
+}
+
+/* 📱 MOBILE OVERRIDE */
+@media only screen and (max-width: 767px) {
+    .container.main .hidden-xs {
+        display: block !important;
+    }
+}
+
+/* 🌿 CREDITS (DO NOT REMOVE) */ 
+.breadcrumb::after { 
+	content: "CSS by Sak#327675"; 
+	color: #7dffcc; /* jade glow */
+	text-shadow: 1px 1px 1.5px #08140f; 
+	font-size: 17px !important; 
+	position: absolute; 
+	right: 13%; 
+	z-index: 100 
+}
+
+/* 🌿 DYNASTY LIST */
+.dynastylist .left {
+	position: relative;
+	overflow: hidden;
+	border-radius: 10px;
+	background-size: cover !important;
+	background-position: center !important;
+	background-repeat: no-repeat !important;
+	transition: 0.8s ease;
+	box-shadow: 1px 1px 5px #08140f;
+	width: 200px;
+	height: 150px;
+	display: block;
+}
+
+/* ensure anchor doesn't collapse layout */
+.dynastylist a {
+	display: block;
+}
+
+/* shared behavior fix (prevents weird stretching / override conflicts) */
+.dynastylist .left {
+	display: block;
+}
+
+/* 🌿 Dynasty */
+div.left img {
+    content: url('https://i.ibb.co/N2XcX0yQ/Screenshot-2026-05-04-at-05-42-32.png') !important;
+    object-fit: cover;
+    object-position: top;
+    padding: 0;
+    height: 130px;
+    max-width: 130px !important;
+    border-bottom-left-radius: inherit;
+    border-bottom-right-radius: inherit;
+}
+
+/* ✨ hover glow effect (forest bioluminescence vibe) */
+.row.dynastycollection .dynastylist .left:hover {
+	transform: scale(1.03);
+	box-shadow:
+		0 0 10px #5fffc155,
+		0 0 20px #2cffb533,
+		1px 1px 5px #08140f;
+	filter: brightness(1.15) saturate(1.2);
+}
+
+/* 🌿 BACKGROUND TABLE (forest base) */
+.table {
+	background: #0b1712; /* deep forest base */
+	border: 0px ridge;
+	text-shadow: 1px 1px 1.5px #000;
+	border-radius: 10px !important;
+	border-collapse: separate;
+	box-shadow: 0 0 10px #2cffb522;
+}
+
+.table a:link {
+	color: #7dffcc !important; /* jade glow */
+	transition: 0.5s!important;
+}
+
+.table a:visited {
+	color: #7dffcc !important;
+	transition: 0.5s!important;
+}
+
+.table a:active {
+	color: #a6fff2 !important; /* soft bright flash */
+	transition: 0.5s!important;
+} 
+
+.table a:hover {
+	color: #bfffe2 !important; /* mint glow */
+	-webkit-transform: scale(1.1);
+	transition: 0.7s!important;
+}
+
+/* ============================= */
+/* 🌿 CONTAINER */
+/* ============================= */
+.boxcontainer {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    gap: 10px;
+}
+
+/* ============================= */
+/* 🌿 BOX (NATURE THEME) */
+/* ============================= */
+.box {
+    flex: 1;
+    height: 240px;
+
+    background: linear-gradient(
+        180deg,
+        rgba(34, 48, 28, 0.95),   /* deep forest green */
+        rgba(18, 26, 16, 0.95)    /* shadowed earth */
+    ) !important;
+
+    color: #e7f5dd; /* soft leaf white-green */
+    padding: 12px;
+
+    border: 1px solid rgba(124, 160, 90, 0.35); /* moss outline */
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 18px rgba(0,0,0,0.7),
+        inset 0 0 25px rgba(124,160,90,0.10),
+        0 0 8px rgba(160,200,120,0.18);
+
+    box-sizing: border-box;
+    overflow-y: auto;
+
+    transition: all 0.35s ease;
+}
+
+/* ============================= */
+/* 🌿 EARTHY HOVER */
+/* ============================= */
+.box:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 0 25px rgba(124,160,90,0.35),
+        inset 0 0 35px rgba(180,220,140,0.18);
+
+    border-color: rgba(180,220,140,0.45);
+}
+
+/* ============================= */
+/* 🖼️ IMAGE SAFETY */
+/* ============================= */
+.box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+
+    box-shadow: 0 0 10px rgba(124,160,90,0.18);
+}
+
+/* ============================= */
+/* 🔤 HEADINGS */
+/* ============================= */
+.box h3 {
+    color: #d6f5b0; /* soft spring leaf */
+    text-align: center;
+    margin-bottom: 6px;
+    font-size: 18px;
+
+    text-shadow: 0 0 8px rgba(124,160,90,0.5);
+}
+
+/* ============================= */
+/* 📜 SCROLLBAR */
+/* ============================= */
+.box::-webkit-scrollbar {
+    width: 8px;
+}
+
+.box::-webkit-scrollbar-track {
+    background: rgba(18,26,16,0.9);
+    border-radius: 10px;
+}
+
+.box::-webkit-scrollbar-thumb {
+    background: linear-gradient(#7c9f5a, #a8c97a);
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(124,160,90,0.4);
+}
+
+/* ============================= */
+/* 📱 MOBILE */
+/* ============================= */
+@media (max-width: 767px) {
+    .boxcontainer {
+        flex-direction: column;
+    }
+
+    .box {
+        height: auto;
+    }
+}
+
+/* 🌿 NATURE PARTICLES (fireflies → forest glow) */
+.firefly::before {
+    background: #7adf8a; /* soft leaf glow */
+    opacity: 0.35;
+    animation: drift ease alternate infinite;
+}
+
+.firefly::after {
+    background: #ffd98a; /* warm firefly gold */
+    opacity: 0;
+    box-shadow: 0 0 0vw 0vw #7adf8a;
+    animation: drift ease alternate infinite, flash ease infinite;
+}
+
+/* 🌿 MOVEMENT SET 12 */
+.firefly:nth-child(12) {
+  animation-name: move12;
+}
+.firefly:nth-child(12)::before {
+  animation-duration: 17s;
+}
+.firefly:nth-child(12)::after {
+  animation-duration: 17s, 8765ms;
+  animation-delay: 0ms, 4321ms;
+}
+
+@keyframes move12 {
+  0% { transform: translateX(10vw) translateY(-10vh) scale(0.5); }
+  25% { transform: translateX(-30vw) translateY(20vh) scale(0.7); }
+  50% { transform: translateX(20vw) translateY(30vh) scale(0.85); }
+  75% { transform: translateX(-15vw) translateY(-25vh) scale(0.6); }
+  100% { transform: translateX(0vw) translateY(0vh) scale(0.6); }
+}
+
+.firefly:nth-child(12) {
+  animation-name: move12;
+}
+.firefly:nth-child(12)::before {
+  animation-duration: 15s;
+}
+.firefly:nth-child(12)::after {
+  animation-duration: 15s, 8700ms;
+  animation-delay: 0ms, 2600ms;
+}
+
+/* 🌿 MOVEMENT SET 13 */
+.firefly:nth-child(13) {
+  animation-name: move13;
+}
+.firefly:nth-child(13)::before {
+  animation-duration: 12s;
+}
+.firefly:nth-child(13)::after {
+  animation-duration: 12s, 9600ms;
+  animation-delay: 0ms, 1950ms;
+}
+
+@keyframes move13 {
+  0% { transform: translateX(22vw) translateY(23vh) scale(0.44); }
+  25% { transform: translateX(-42vw) translateY(36vh) scale(0.77); }
+  50% { transform: translateX(10vw) translateY(-20vh) scale(0.9); }
+  75% { transform: translateX(-36vw) translateY(-9vh) scale(0.6); }
+  100% { transform: translateX(15vw) translateY(25vh) scale(0.53); }
+}
+
+/* 🌿 MOVEMENT SET 14 */
+.firefly:nth-child(14) {
+  animation-name: move14;
+}
+.firefly:nth-child(14)::before {
+  animation-duration: 16s;
+}
+.firefly:nth-child(14)::after {
+  animation-duration: 16s, 9500ms;
+  animation-delay: 0ms, 8300ms;
+}
+
+@keyframes move14 {
+  0% { transform: translateX(15vw) translateY(-28vh) scale(0.80); }
+  25% { transform: translateX(-47vw) translateY(-10vh) scale(0.93); }
+  50% { transform: translateX(16vw) translateY(-9vh) scale(0.68); }
+  75% { transform: translateX(-23vw) translateY(34vh) scale(0.60); }
+  100% { transform: translateX(0vw) translateY(0vh) scale(0.55); }
+}
+
+/* 🌿 MOVEMENT SET 15 */
+.firefly:nth-child(15) {
+  animation-name: move15;
+}
+.firefly:nth-child(15)::before {
+  animation-duration: 17s;
+}
+.firefly:nth-child(15)::after {
+  animation-duration: 17s, 6300ms;
+  animation-delay: 0ms, 8450ms;
+}
+
+@keyframes move15 {
+  0% { transform: translateX(-7vw) translateY(-24vh) scale(0.78); }
+  25% { transform: translateX(45vw) translateY(-16vh) scale(0.64); }
+  50% { transform: translateX(-27vw) translateY(36vh) scale(0.81); }
+  75% { transform: translateX(31vw) translateY(29vh) scale(0.57); }
+  100% { transform: translateX(18vw) translateY(47vh) scale(1); }
+}
+
+/* 🌿 SHARED MOTION EFFECT */
+@keyframes drift {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
